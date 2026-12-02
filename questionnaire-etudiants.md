@@ -11,18 +11,18 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 
 ## 1. Identité
 
-- Nom et prénom :
-- Adresse e-mail (université) :
-- Année : [ ] M1 &nbsp;&nbsp; [ ] M2
-- Groupe de TD (si connu) :
+- Nom et prénom : Victor Jockin
+- Adresse e-mail (université) : victor.jockin@etu.univ-tlse2.fr
+- Année : [X] M1 &nbsp;&nbsp; [ ] M2
+- Groupe de TD (si connu) : 
 
 ## 2. Parcours
 
-- Diplôme d'entrée (licence, BUT, école, autre) et année d'obtention :
-- Parcours précédent en informatique (formation, stages, alternance) :
-- Avez-vous déjà travaillé en entreprise dans le développement logiciel ? [ ] Oui &nbsp;&nbsp; [ ] Non
-  - Si oui, durée et type de poste :
-- Entreprise d'alternance ou de stage actuelle (secteur et taille, si vous le souhaitez) :
+- Diplôme d'entrée (licence, BUT, école, autre) et année d'obtention : BUT
+- Parcours précédent en informatique (formation, stages, alternance) : BUT Informatique, 2 stages (Vectory3 aux Pays-Bas et IRIT)
+- Avez-vous déjà travaillé en entreprise dans le développement logiciel ? [X] Oui &nbsp;&nbsp; [ ] Non
+  - Si oui, durée et type de poste : Stagiaire développeur Python pendant 2 mois à Vectory3), puis 4 mois à l'IRIT
+- Entreprise d'alternance ou de stage actuelle (secteur et taille, si vous le souhaitez) : En recherche
 - Rythme d'alternance : 3 semaines à l'université, 6 semaines en entreprise. Ce rythme pose-t-il une contrainte particulière pour le suivi du module ? :
 
 ## 3. Langages et outils
@@ -31,26 +31,26 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 
    | Domaine                                     | Niveau (0-3) | Commentaire |
    | ------------------------------------------- | ------------ | ----------- |
-   | Programmation orientée objet                |              |             |
-   | Java                                        |              |             |
-   | C# / .NET                                   |              |             |
-   | TypeScript / JavaScript                     |              |             |
-   | Python                                      |              |             |
-   | Tests unitaires                             |              |             |
-   | TDD (développement piloté par les tests)    |              |             |
-   | Git et travail en équipe                    |              |             |
-   | Docker / conteneurs                         |              |             |
-   | API REST / HTTP                             |              |             |
-   | UML et modélisation                         |              |             |
-   | Bases de données relationnelles             |              |             |
-   | Messagerie (RabbitMQ, Kafka, ou équivalent) |              |             |
-   | Cloud (AWS, Azure, GCP, ou équivalent)      |              |             |
+   | Programmation orientée objet                | 2            |             |
+   | Java                                        | 2            |             |
+   | C# / .NET                                   | 1            |             |
+   | TypeScript / JavaScript                     | 2            |             |
+   | Python                                      | 2            |             |
+   | Tests unitaires                             | 1            |             |
+   | TDD (développement piloté par les tests)    | 1            |             |
+   | Git et travail en équipe                    | 2            |             |
+   | Docker / conteneurs                         | 1            |             |
+   | API REST / HTTP                             | 1            |             |
+   | UML et modélisation                         | 1            |             |
+   | Bases de données relationnelles             | 2            |             |
+   | Messagerie (RabbitMQ, Kafka, ou équivalent) | 0            |             |
+   | Cloud (AWS, Azure, GCP, ou équivalent)      | 0            |             |
 
 2. **Autres langages ou outils.** Ajoutez ceux que vous utilisez.
 
    | Langage ou outil | Niveau (0-3) | Commentaire |
    | ---------------- | ------------ | ----------- |
-   |                  |              |             |
+   | AsciiDoc         | 2            |             |
    |                  |              |             |
    |                  |              |             |
 
@@ -60,31 +60,31 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 
    | Notion                                                                     | Connue ? (Oui / Un peu / Non) | Où l'avez-vous rencontrée ? |
    | -------------------------------------------------------------------------- | ----------------------------- | --------------------------- |
-   | Patrons de conception (GoF) : fabrique, singleton, observateur, stratégie… |                               |                             |
-   | Injection de dépendances / inversion de contrôle                           |                               |                             |
-   | Architecture en couches, MVC                                               |                               |                             |
-   | Monolithe modulaire                                                        |                               |                             |
-   | Architecture hexagonale (ports et adaptateurs)                             |                               |                             |
-   | Vertical Slice Architecture                                                |                               |                             |
-   | CQRS                                                                       |                               |                             |
-   | Event sourcing                                                             |                               |                             |
-   | Architectures événementielles, bus de messages                             |                               |                             |
-   | Principes SOLID                                                            |                               |                             |
-   | Clean code                                                                 |                               |                             |
-   | Pyramide de tests, tests d'architecture                                    |                               |                             |
+   | Patrons de conception (GoF) : fabrique, singleton, observateur, stratégie… | Oui                           |                             |
+   | Injection de dépendances / inversion de contrôle                           | Un peu                        |                             |
+   | Architecture en couches, MVC                                               | Oui                           |                             |
+   | Monolithe modulaire                                                        | Un peu                        |                             |
+   | Architecture hexagonale (ports et adaptateurs)                             | Un peu                        |                             |
+   | Vertical Slice Architecture                                                | Non                           |                             |
+   | CQRS                                                                       | Non                           |                             |
+   | Event sourcing                                                             | Non                           |                             |
+   | Architectures événementielles, bus de messages                             | Un peu                        |                             |
+   | Principes SOLID                                                            | Oui                           |                             |
+   | Clean code                                                                 | Oui                           |                             |
+   | Pyramide de tests, tests d'architecture                                    | Non                           |                             |
 
 ## 5. Ce que vous avez déjà mis en pratique
 
 Écrivez vos réponses sous chaque « Réponse : ». Vous pouvez continuer sur plusieurs lignes, en les indentant de 4 espaces.
 
 - Décrivez en quelques lignes un projet, un code ou une architecture que vous avez conçu ou fait évoluer.
-  - Réponse :
-- Langage :
-  - Réponse :
+  - Réponse : Un framework/moteur de jeu 2D construit sur LWJGL. Regroupera à terme tous les systèmes nécessaires au développement d'un jeu (système d'entités, scripts, rendu et audio, ressources...).
+- Langage : 
+  - Réponse : Java (LTS 25)
 - Taille approximative (lignes de code, nombre de classes, nombre d'utilisateurs) :
-  - Réponse :
+  - Réponse : Environ 10 000 lignes actuellement
 - Ce qui vous a posé problème :
-  - Réponse :
+  - Réponse : La conception des API de sorte à ce qu'elles soient cohérentes et "durables", et l'organisation des classes pour faciliter les ajouts de fonctionnalité et assurer la meilleure maintenabilité d.
 
 ## 6. Usage de l'IA
 
@@ -93,51 +93,51 @@ Cochez les cases avec un `x` (`[x]`). Écrivez vos réponses sous chaque « Rép
 - Utilisez-vous des outils d'IA générative (ChatGPT, Claude, Copilot, Cursor, etc.) dans la vie courante ?
   - [ ] Jamais
   - [ ] Parfois
-  - [ ] Souvent
+  - [X] Souvent
   - [ ] Tous les jours
 - Et pour vos études (rédaction, compréhension de cours, révisions) ? Lesquels et pour quoi faire :
   - Réponse :
 - Dans le développement logiciel, que faites-vous avec l'IA ?
   - [ ] Compléter du code
-  - [ ] Générer des fonctions ou des classes
-  - [ ] Écrire des tests
-  - [ ] Refactorer
-  - [ ] Expliquer du code existant
-  - [ ] Déboguer
+  - [X] Générer des fonctions ou des classes
+  - [X] Écrire des tests
+  - [X] Refactorer
+  - [X] Expliquer du code existant
+  - [X] Déboguer
   - [ ] Utiliser un agent de codage autonome
   - [ ] Rien de tout cela
 - Votre entreprise d'alternance encadre-t-elle l'usage de l'IA (outils autorisés, interdits, règles de confidentialité) ?
   - Réponse :
 - Comment vérifiez-vous le code produit par une IA avant de l'utiliser ?
-  - Réponse :
+  - Réponse : En le relisant, en cherchant des références (des projets qui utiliseraient des principes similaires par exemple) et en questionnant l'IA sur la pertinence du résultat produit.
 - Un exemple où l'IA vous a fait gagner du temps :
-  - Réponse :
+  - Réponse : À titre personnel, je trouve l'IA très efficace pour ce qui est d'identifier des paradigmes de programmation ou d'architecture pouvant répondre à un besoin défini. Elle me permet souvent d'avoir une vue d'ensemble des possibilités avant de coder.
 - Un exemple où l'IA vous a fait perdre du temps ou vous a induit en erreur :
-  - Réponse :
+  - Réponse : Sur certaisn outils ou langages spécifiques, AsciiDoc par exemple, certaines IA hallucinant et inventent des fonctionnalités pour tenter de répondre aux questions que je pose. Je me suis parfois retrouvé à tester 10 propositions de l'IA et aucune ne fonctionnait, et je n'aurai pas perdu ce temps si elle m'avait simplement dit que ce que je cherchais à faire était tout simplement impossible.
 - Selon vous, comment l'IA va-t-elle changer les métiers du logiciel (développeur, architecte, testeur, data) d'ici 5 ans ?
-  - Réponse :
+  - Réponse : Je pense que l'IA devrait permettre aux développeurs de produire du code plus rapidement et de concevoir des architectures plus adaptée aux besoins car disposant de toutes les ressources auxquelles l'IA a accès. Il faudra toujours des développeurs pour encadrer les décisions prisees par une IA, autant en terme de conception que de développement, et je pense que l'IA devrait devenir un exécutant, plus qu'un développeur à part entière. J'espère enfin que le développeur ne devra pas se résoudre à devenir un simple auteur de prompts.
 - Quelles compétences deviennent plus importantes, lesquelles moins ?
-  - Réponse :
+  - Réponse : La compréhension des concepts de développement logiciel, la connaissance du plus large panel d'outils, de frameworks et de langages, ainsi que l'acquisition de bases dans les domaines annexes (base de données, réseau, système...) resteront selon moi primordiales pour être un bon développeur. En revanche, il est évident que connaitre sur le bout des doigts toutes les méthodes et APIs proposées par un langage ne sera plus aussi pertinent qu'aujourd'hui.
 - Souhaitez-vous que le module intègre l'IA (par exemple l'utiliser pour générer des tests ou refactorer, puis critiquer le résultat) ?
-  - [ ] Oui
+  - [X] Oui
   - [ ] Non
   - [ ] Sans avis
 
 ## 7. Attentes
 
 - Qu'attendez-vous de ce module ? (trois points au maximum)
-  - Attente 1 :
+  - Attente 1 : En apprendre davantage sur les paradigmes d'architecture et la conception de logiciels
   - Attente 2 :
   - Attente 3 :
 - Quelle utilisation professionnelle prévoyez-vous des patrons et architectures vus en cours ?
-  - Réponse :
+  - Réponse : Appliquer ces patrons et architectures dans le cadre professionnel serait l'idéal : )
 - Un sujet que vous voudriez absolument voir traiter :
   - Réponse :
 - Un sujet que vous voudriez éviter :
   - Réponse :
 - Préférez-vous des exercices plutôt :
   - [ ] en binôme
-  - [ ] seul
+  - [X] seul
   - [ ] indifférent
 
 ## 8. Pour finir
@@ -145,7 +145,7 @@ Cochez les cases avec un `x` (`[x]`). Écrivez vos réponses sous chaque « Rép
 - Une question que vous vous posez sur le sujet :
   - Réponse :
 - Autre chose que l'enseignant doit savoir sur votre situation pour bien vous accompagner ?
-  - Réponse :
+  - Réponse : Tiers-Temps pour les examens (handicap visuel)
 
 ---
 
