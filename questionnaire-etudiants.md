@@ -14,7 +14,9 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 - Nom et prénom : Victor Jockin
 - Adresse e-mail (université) : victor.jockin@etu.univ-tlse2.fr
 - Année : [X] M1 &nbsp;&nbsp; [ ] M2
-- Groupe de TD (si connu) : 
+- Groupe de TD (si connu) :
+
+Présent au cours du 11 décembre 2026 de 14h à 18h.
 
 ## 2. Parcours
 
